@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
-DEPT: 
-BRANCH: 
+NAME : Udaya kumar
+DEPT: Mechatronics
+BRANCH:B.E
