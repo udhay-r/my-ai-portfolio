@@ -1,15 +1,22 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Udaya kumar R
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a Mechatronics Engineering student passionate about technology, programming, and innovation. I am exploring Generative AI, Python, and AI-powered tools to improve my technical and problem-solving skills. I enjoy learning new technologies and building practical projects.
 
 ## Skills I learned
-- 
-- 
+ - Python Programming
+- C Programming
+- Generative AI Tools
+- Prompt Engineering
+- AI-Assisted Coding
+- Debugging and Problem Solving
+- Git and GitHub
+
+  
 
 ## My work
 | Day | Folder | What is inside |
